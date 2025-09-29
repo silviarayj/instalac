@@ -1,0 +1,17 @@
+#cloud-config
+autoinstall:
+version: 1
+locale: es_ES.UTF-8
+keyboard:
+layout: es
+timezone: Europe/Madrid
+network:
+version: 2
+ethernets:
+enp1s0:
+dhcp4: true
+identity:
+username: usuario
+hostname: usuarioubuntu
+password:
+'c534a6949853e150aa41db0bfb2292fe9734581516acaee0702aaa2745381e117be22981fb1daf350dbfa910efb5571aba5fa3877edf45948be7c739c57f6ba0'
